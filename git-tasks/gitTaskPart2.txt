@@ -1,0 +1,61 @@
+
+Work with the repository of the first task.
+!!! Don't change the content of the same file when you switch the branches to avoid file's conflict
+
+1. on branch develop create a file food.txt, add some text to it
+	do 1 commit
+
+2. from branch develop create a new branch (with name - test),
+	!!!!!!(don't make any changes in food.txt on this step)!!!!!!
+	do 2 commits on it, 
+	then switch to develop, 
+	do one more commit 
+	merge branch test to develop
+	git log
+
+3. checkout on the first commit of the branch master 
+	create a new branch (firstBr) from this commit
+	do 2 more commits on this branch
+	rebase it with branch test
+	git log
+	reset hard last 2 commits
+	git log
+	what happen with commit history?
+	
+4. search the commits that have been reset
+	create a new branch (lost) from one of them 
+	git log
+	do some changes and then commit amend
+	git log
+	what happen with commit history? 
+
+5. checkout on the develop branch,
+	add new content in food.txt file, then commit them,
+	add some new content to the same file, (don't make a commit)
+	git status
+	now switch to test branch
+	git status
+	what you can see at this moment? why it happen? solve the problem!
+
+6. switch to the branch firstBr 
+	create a new file (color.txt), do commit
+	add content to this new file, (don't make a commit)
+	switch to master
+	what happen? why?
+	
+
+!!!!!note: use the follow command:
+	git commit --amend
+	git merge
+	git rebase
+	git reset	
+	git reflog
+	git log --decorate --graph --oneline
+
+
+The solution of the task should to be represented by the following template:
+
+1) condition number 1
+	solution with screenshot
+2) condition number 2
+	...

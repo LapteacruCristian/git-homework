@@ -1,0 +1,33 @@
+1) Create a local repo and link it with remote repo (on github or bitbucket platforme)
+2) Create a new txt file (with name file1.txt) on the main branch and then add something changes (do 2 commits)
+3) Create a new branch from main with name develop:
+	- create a new txt file (file2.txt) 
+	- change the name of the file1.txt and then modify the content of the file1.txt
+	- add all these changes to index area, then add a new content to file2.txt, do commit, run git log
+	- run command ls -l, check files content
+4) Move to main branch:
+	- What happen? Why? How to solve this? (you must to have an issue)
+	- solve the issue and move to main branch, 
+	- run git log, what do you see?
+	- run command ls -l, check files content, what difference you see?
+5) Create a new file (.gitignore). Add to it the extension of the files what you want to ignore, then commit. 
+	- move to develop
+	- Create a new file that you want to ignore, commit.
+	- What happen? why?git 
+
+//note
+	!!!! use the following commands:
+		git status, 
+		git log, 
+		git diff, 
+		git add, 
+		git commit, 
+		git checkout
+		cat fileName.txt - check file content
+
+The solution of the task must be represented by the following template:
+
+1) condition number 1
+	solution with screenshot and few comments 
+2) condition number 2
+	...
